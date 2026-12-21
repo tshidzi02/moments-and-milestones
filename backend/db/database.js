@@ -58,9 +58,11 @@ function jsonStore() {
 }
 
 function firestoreStore() {
-  const admin = require("firebase-admin");
-  if (!admin.apps.length) admin.initializeApp();
-  const db = admin.firestore();
+  // firebase-admin v13+ only has the modular API (admin.apps no longer exists)
+  const { initializeApp, getApps } = require("firebase-admin/app");
+  const { getFirestore } = require("firebase-admin/firestore");
+  if (!getApps().length) initializeApp();
+  const db = getFirestore();
   const col = name => db.collection(PREFIX + name);
   let seeded = null;
   return {
