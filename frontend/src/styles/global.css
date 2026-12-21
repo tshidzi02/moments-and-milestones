@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Jost', sans-serif;
+  background: #ECE4D7;
+  color: #2C2826;
+}
+
+h1, h2, h3, h4 { font-family: 'Cormorant Garamond', serif; }
+
+input, textarea, select { font-family: 'Jost', sans-serif; outline: none; }
+
+/* Scroll animations */
+.fade { opacity: 0; transform: translateY(28px); transition: all 0.8s ease; }
+.fade.in { opacity: 1; transform: translateY(0); }
+
+/* Hover lift */
+.lift { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+.lift:hover { transform: translateY(-5px); box-shadow: 0 14px 36px rgba(44,40,38,0.15); }
+
+/* Package tabs */
+.pkg-tab {
+  cursor: pointer; padding: 9px 20px; border-radius: 24px;
+  font-size: 13px; border: 1px solid; transition: all 0.25s;
+  font-family: 'Jost', sans-serif;
+}
+.pkg-tab.active { background: #CDACA1; color: #FAFAF8; border-color: #CDACA1; }
+.pkg-tab.inactive { background: transparent; color: #4A433E; border-color: #DDC8B7; }
+
+/* Tier cards */
+.tier-bronze { background: linear-gradient(135deg, #FFF8E1, #FFF3CD); }
+.tier-silver { background: linear-gradient(135deg, #ECEFF1, #E8EAF6); }
+.tier-gold   { background: linear-gradient(135deg, #FCE4EC, #F8BBD9); }
+
+/* Add-on tags (BYO) */
+.addontag {
+  display: inline-block; border-radius: 8px; padding: 6px 12px;
+  margin: 4px; font-size: 13px; cursor: pointer; transition: all 0.2s;
+  background: rgba(205,172,161,0.12); border: 1px solid rgba(205,172,161,0.35); color: #4A433E;
+  font-family: 'Jost', sans-serif;
+}
+.addontag:hover, .addontag.sel { background: #CDACA1; color: #FAFAF8; border-color: #CDACA1; }
+.addontag.sel { font-weight: 500; }
