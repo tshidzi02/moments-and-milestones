@@ -3,7 +3,7 @@ import { scrollTo } from "../hooks/useScrollFade";
 
 export default function Hero() {
   return (
-    <section id="home" style={{ minHeight: "100vh", paddingTop: 64, position: "relative", display: "flex", alignItems: "center", background: C.dark, overflow: "hidden" }}>
+    <section id="home" style={{ minHeight: "100vh", paddingTop: 64, paddingBottom: 120, position: "relative", display: "flex", alignItems: "center", background: C.dark, overflow: "hidden" }}>
 
       {/* Background image grid */}
       <div style={{ position: "absolute", inset: 0, display: "grid", gridTemplateColumns: "1fr 1fr 1fr", gridTemplateRows: "1fr 1fr", gap: 2, opacity: 0.38 }}>
