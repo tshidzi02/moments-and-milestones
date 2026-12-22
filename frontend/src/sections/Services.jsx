@@ -1,4 +1,4 @@
-import { C, SERVICES, IMG_COLORS, IMG_LABELS } from "../data/constants";
+import { C, SERVICES, IMG_LABELS, photoBg } from "../data/constants";
 
 export default function Services({ onServiceClick }) {
   return (
@@ -22,12 +22,8 @@ export default function Services({ onServiceClick }) {
               style={{ background: C.white, borderRadius: 16, overflow: "hidden", cursor: "pointer" }}
               onClick={() => onServiceClick(s)}
             >
-              {/* Image placeholder */}
-              <div style={{ height: 200, background: IMG_COLORS[s.imgIdx], position: "relative", display: "flex", alignItems: "center", justifyContent: "center" }}>
-                <div style={{ textAlign: "center", color: "rgba(255,255,255,0.7)" }}>
-                  <div style={{ fontSize: 36, marginBottom: 6 }}>📷</div>
-                  <div style={{ fontSize: 12 }}>{IMG_LABELS[s.imgIdx]}</div>
-                </div>
+              {/* Photo */}
+              <div role="img" aria-label={IMG_LABELS[s.imgIdx]} style={{ ...photoBg(s.imgIdx, 800), height: 200, position: "relative" }}>
                 <div style={{ position: "absolute", top: 12, left: 12, background: "rgba(205,172,161,0.9)", color: C.white, fontSize: 10, letterSpacing: 1.5, textTransform: "uppercase", padding: "4px 12px", borderRadius: 20 }}>
                   {s.tag}
                 </div>

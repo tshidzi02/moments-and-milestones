@@ -116,7 +116,7 @@ export default function Packages() {
         {/* CTA */}
         <div className="fade" style={{ textAlign: "center" }}>
           <p style={{ color: C.slate, fontSize: 14, marginBottom: 16, fontStyle: "italic" }}>
-            All packages include setup, labour and transport within 20 km of Cape Town CBD.
+            All packages include setup, labour and transport within 20 km of Johannesburg CBD.
           </p>
           <button
             onClick={() => scrollTo("contact")}

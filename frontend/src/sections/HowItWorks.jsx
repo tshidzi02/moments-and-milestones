@@ -1,4 +1,4 @@
-import { C, STEPS, IMG_COLORS, IMG_LABELS } from "../data/constants";
+import { C, STEPS, IMG_LABELS, photoBg } from "../data/constants";
 
 export default function HowItWorks() {
   return (
@@ -26,9 +26,7 @@ export default function HowItWorks() {
         {/* Mini showcase */}
         <div className="fade" style={{ marginTop: 60, display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: 12 }}>
           {[2, 6, 10, 17].map(i => (
-            <div key={i} style={{ height: 150, background: IMG_COLORS[i], borderRadius: 12, display: "flex", alignItems: "center", justifyContent: "center", color: "rgba(255,255,255,0.7)", fontSize: 11, textAlign: "center", padding: 8 }}>
-              {IMG_LABELS[i]}
-            </div>
+            <div key={i} role="img" aria-label={IMG_LABELS[i]} style={{ ...photoBg(i, 600), height: 180, borderRadius: 12 }} />
           ))}
         </div>
       </div>

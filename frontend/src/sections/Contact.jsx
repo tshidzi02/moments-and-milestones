@@ -67,7 +67,7 @@ export default function Contact() {
           {[
             { icon: "📞", label: "Call / WhatsApp", val: "+27 000 000 000" },
             { icon: "✉️", label: "Email", val: "hello@momentsandmilestones.co.za" },
-            { icon: "📍", label: "Based In", val: "Cape Town, South Africa" },
+            { icon: "📍", label: "Based In", val: "Johannesburg, South Africa" },
             { icon: "🕐", label: "Working Hours", val: "Mon – Sat: 8am – 7pm" },
             { icon: "🎁", label: "Services", val: "Proposals · Birthdays · Valentine's · Anniversaries" },
           ].map((c, i) => (
@@ -161,7 +161,7 @@ export default function Contact() {
               >
                 {submitting ? "Sending…" : "Send My Enquiry ✨"}
               </button>
-              <p style={{ color: C.slate, fontSize: 12, textAlign: "center" }}>We respond within 24 hours · Based in Cape Town</p>
+              <p style={{ color: C.slate, fontSize: 12, textAlign: "center" }}>We respond within 24 hours · Based in Johannesburg</p>
             </form>
           )}
         </div>

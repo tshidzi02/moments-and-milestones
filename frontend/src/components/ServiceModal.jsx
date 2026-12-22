@@ -1,4 +1,4 @@
-import { C, IMG_COLORS, IMG_LABELS } from "../data/constants";
+import { C, IMG_LABELS, photoBg } from "../data/constants";
 import { scrollTo } from "../hooks/useScrollFade";
 
 export default function ServiceModal({ service, onClose }) {
@@ -17,13 +17,8 @@ export default function ServiceModal({ service, onClose }) {
           style={{ position: "absolute", top: 14, right: 14, background: C.blush, border: "none", borderRadius: "50%", width: 34, height: 34, fontSize: 17, color: C.white, cursor: "pointer", zIndex: 10 }}
         >×</button>
 
-        {/* Image placeholder */}
-        <div style={{ height: 240, background: IMG_COLORS[service.imgIdx], display: "flex", alignItems: "center", justifyContent: "center", borderRadius: "20px 20px 0 0" }}>
-          <div style={{ textAlign: "center", color: "rgba(255,255,255,0.8)" }}>
-            <div style={{ fontSize: 48 }}>🌸</div>
-            <div style={{ fontSize: 14, marginTop: 8 }}>{IMG_LABELS[service.imgIdx]}</div>
-          </div>
-        </div>
+        {/* Photo */}
+        <div role="img" aria-label={IMG_LABELS[service.imgIdx]} style={{ ...photoBg(service.imgIdx, 1000), height: 240, borderRadius: "20px 20px 0 0" }} />
 
         <div style={{ padding: "28px 30px" }}>
           <p style={{ color: C.blush, fontSize: 11, letterSpacing: 2, textTransform: "uppercase", marginBottom: 8 }}>{service.tag}</p>

@@ -45,3 +45,14 @@ export const STEPS = [
 export const NAV_ITEMS = ["Home","Services","Packages","Build Your Own","Gallery","How It Works","Testimonials","Contact"];
 
 export const API_BASE = process.env.REACT_APP_API_URL || "http://localhost:5000/api";
+
+// Free stock photos from Pexels (free for commercial use). Swap for your own event photos later.
+export const IMG_IDS = [14703685, 30156898, 29616928, 30156894, 37169827, 34972173, 33602220, 3394219, 30722358, 31562641, 34833097, 17754244, 38701673, 36845210, 9578718, 34972176, 1543762, 7336924, 14515158, 14457430];
+export const imgUrl = (i, w = 1200) =>
+  `https://images.pexels.com/photos/${IMG_IDS[i]}/pexels-photo-${IMG_IDS[i]}.jpeg?auto=compress&cs=tinysrgb&w=${w}`;
+export const photoBg = (i, w = 1200) => ({
+  backgroundColor: IMG_COLORS[i],
+  backgroundImage: `url("${imgUrl(i, w)}")`,
+  backgroundSize: "cover",
+  backgroundPosition: "center",
+});

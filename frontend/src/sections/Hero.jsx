@@ -1,4 +1,4 @@
-import { C, IMG_COLORS, IMG_LABELS } from "../data/constants";
+import { C, IMG_LABELS, photoBg } from "../data/constants";
 import { scrollTo } from "../hooks/useScrollFade";
 
 export default function Hero() {
@@ -6,11 +6,9 @@ export default function Hero() {
     <section id="home" style={{ minHeight: "100vh", paddingTop: 64, paddingBottom: 120, position: "relative", display: "flex", alignItems: "center", background: C.dark, overflow: "hidden" }}>
 
       {/* Background image grid */}
-      <div style={{ position: "absolute", inset: 0, display: "grid", gridTemplateColumns: "1fr 1fr 1fr", gridTemplateRows: "1fr 1fr", gap: 2, opacity: 0.38 }}>
+      <div style={{ position: "absolute", inset: 0, display: "grid", gridTemplateColumns: "1fr 1fr 1fr", gridTemplateRows: "1fr 1fr", gap: 2, opacity: 0.6 }}>
         {[0, 1, 2, 6, 11, 17].map(i => (
-          <div key={i} style={{ background: IMG_COLORS[i], display: "flex", alignItems: "center", justifyContent: "center", fontSize: 11, color: "rgba(255,255,255,0.4)", textAlign: "center", padding: 8 }}>
-            <span>{IMG_LABELS[i]}</span>
-          </div>
+          <div key={i} role="img" aria-label={IMG_LABELS[i]} style={photoBg(i, 900)} />
         ))}
       </div>
 
@@ -21,7 +19,7 @@ export default function Hero() {
       <div style={{ position: "relative", zIndex: 2, maxWidth: 1200, margin: "0 auto", padding: "80px 40px" }}>
         <div className="fade" style={{ maxWidth: 600 }}>
           <p style={{ color: C.blush, letterSpacing: 4, textTransform: "uppercase", fontSize: 12, marginBottom: 16 }}>
-            Cape Town's Boutique Event Designers
+            Johannesburg's Boutique Event Designers
           </p>
           <h1 style={{ fontSize: 68, color: C.white, fontWeight: 300, lineHeight: 1.1, marginBottom: 20 }}>
             Moments<br />&amp; <em style={{ color: C.sand }}>Milestones</em>
@@ -55,11 +53,11 @@ export default function Hero() {
         {[10, 7, 17].map((i, idx) => (
           <div
             key={idx}
-            style={{ width: 52, height: 52, borderRadius: "50%", background: IMG_COLORS[i], border: `2px solid ${C.sand}`, cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 8, color: C.white, textAlign: "center", padding: 3 }}
+            role="img"
+            aria-label={IMG_LABELS[i]}
+            style={{ ...photoBg(i, 200), width: 52, height: 52, borderRadius: "50%", border: `2px solid ${C.sand}`, cursor: "pointer" }}
             onClick={() => scrollTo("gallery")}
-          >
-            {IMG_LABELS[i].split(" ")[0]}
-          </div>
+          />
         ))}
       </div>
     </section>

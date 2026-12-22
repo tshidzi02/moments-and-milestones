@@ -14,7 +14,7 @@ export default function Navbar() {
       }}>
         <button onClick={() => scrollTo("home")} style={{ background: "none", border: "none", cursor: "pointer", textAlign: "left" }}>
           <h2 style={{ fontSize: 20, color: C.dark, fontWeight: 600, lineHeight: 1 }}>Moments & Milestones</h2>
-          <p style={{ fontSize: 10, color: C.slate, letterSpacing: 2.5, textTransform: "uppercase" }}>Event Company · Cape Town</p>
+          <p style={{ fontSize: 10, color: C.slate, letterSpacing: 2.5, textTransform: "uppercase" }}>Event Company · Johannesburg</p>
         </button>
 
         <div style={{ display: "flex", gap: 18, alignItems: "center", flexWrap: "wrap" }}>
